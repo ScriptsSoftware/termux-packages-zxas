@@ -17,3 +17,4 @@ EOF
 
     chmod +x $TERMUX_PREFIX/bin/zxas
 }
+# ZXAS package
